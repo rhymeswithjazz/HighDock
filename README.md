@@ -72,5 +72,5 @@ The app icon is drawn by `scripts/Icon.swift`. To regenerate:
 
 ```sh
 CLANG_MODULE_CACHE_PATH="$PWD/.build/clang-cache" swift scripts/Icon.swift build/HighDock.iconset
-python3 scripts/pack-icon.py
+iconutil -c icns build/HighDock.iconset -o Resources/HighDock.icns
 ```
